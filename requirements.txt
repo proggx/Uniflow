@@ -1,0 +1,7 @@
+# CUDA build of torch (RTX 50xx needs CUDA 12.8+); without this line pip installs the CPU-only build
+--extra-index-url https://download.pytorch.org/whl/cu132
+
+pymupdf==2.1
+numpy==2.5.4
+torch==2.15.0+cu132
+sentence-transformers==6.3.0

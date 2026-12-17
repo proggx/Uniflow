@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+# Textbook (copyrighted) and vectors (regenerated on first run)
+data/
